@@ -2,7 +2,7 @@
    API client — talks to the Spring Boot backend
    ============================================================ */
 
-const API_BASE = "http://localhost:8081/api";
+const API_BASE = "https://hirehub-o5ix.onrender.com/api";
 
 function getToken() {
     return localStorage.getItem("jp_token");
